@@ -1,1 +1,1 @@
-# Metabase
+© OpenStreetMap contributors
